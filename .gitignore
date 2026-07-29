@@ -1,0 +1,35 @@
+# upload packages
+_upload_*.zip
+*.zip
+
+# rendered output
+output/
+input/
+*.mp4
+*.mov
+*.webm
+styleTransfer_*.jpg
+
+# models — never commit these, they belong in ComfyUI/models/
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.bin
+
+# ComfyUI local state
+ComfyUI/
+temp/
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
