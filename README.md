@@ -6,9 +6,11 @@ material world, while keeping the original architecture, perspective and camera 
 Built for a 4-wall projection piece: the output tiles **seamlessly on the X axis**, so the left
 and right edges of every frame match up when the image is wrapped around a room.
 
-> This workflow produced one of the scenes in **Liquid Horizons** (2026),
-> a four-wall immersive projection piece. Released as-is, with the settings
-> that were actually used.
+> This workflow produced one of the scenes in
+> [**Liquid Horizons**](https://3dvideomapping.net/art/installation-art/2026-liquid-horizons-_en/) (2026),
+> a 360° looped panoramic projection in a 4.2 × 4.2 m enclosed room,
+> [exhibited at F|X|R Médialabor, Veszprém](https://fixir.hu/exhibition/14).
+> Released as-is, with the settings that were actually used.
 
 *(Magyar leírás: [README.hu.md](README.hu.md))*
 

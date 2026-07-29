@@ -6,9 +6,11 @@ ComfyUI workflow, ami egy fényképezett képsorozatot teljesen más anyagvilág
 4 falas projekcióhoz készült: a kimenet **X tengelyen varratmentesen tilingol**, vagyis minden
 kocka bal és jobb széle illeszkedik, amikor a kép körbeér a termen.
 
-> Ezzel a workflow-val készült a **Liquid Horizons** (2026) egyik jelenete —
-> egy négy falas immerzív projekciós munka. Úgy adom közre, ahogy volt,
-> a ténylegesen használt beállításokkal.
+> Ezzel a workflow-val készült a
+> [**Liquid Horizons**](https://3dvideomapping.net/art/installation-art/2026-liquid-horizons-_en/) (2026)
+> egyik jelenete — 360°-os loopolt panorámavetítés egy 4,2 × 4,2 m-es zárt térben,
+> [kiállítva az F|X|R Médialaborban, Veszprémben](https://fixir.hu/exhibition/14).
+> Úgy adom közre, ahogy volt, a ténylegesen használt beállításokkal.
 
 *(English: [README.md](README.md))*
 
