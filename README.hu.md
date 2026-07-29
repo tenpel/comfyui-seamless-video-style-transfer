@@ -14,8 +14,8 @@ kocka bal és jobb széle illeszkedik, amikor a kép körbeér a termen.
 
 | Forráskocka | Stílus-referencia | Kimenet |
 |---|---|---|
-| `stairway_seq_000000.jpg` | `neuronWithBubbles_ref.jpeg` | `stairway_brained_out.jpg` |
-| elhagyatott brutalista lépcsőház, 3840×2160 | bio-organikus membrán oxigénbuborékokkal, 5504×3072 | 3072×1728 |
+| [![Forráskocka — elhagyatott brutalista lépcsőház](stairway_seq_000000.jpg)](stairway_seq_000000.jpg) | [![Stílus-referencia — bio-organikus membrán oxigénbuborékokkal](neuronWithBubbles_ref.jpeg)](neuronWithBubbles_ref.jpeg) | [![Kimenet — a lépcsőház organikus szövetként újrarenderelve](stairway_brained_out.jpg)](stairway_brained_out.jpg) |
+| elhagyatott brutalista lépcsőház — maga is AI render — 3840×2160 | bio-organikus membrán oxigénbuborékokkal, 2048×1143-ban közreadva (5504×3072-es eredetiből) | 3072×1728 |
 
 A lépcsőház ívei, nyílásai és mélységi rétegzése túléli az átrenderelést — csak beton helyett
 szövet lesz belőlük.

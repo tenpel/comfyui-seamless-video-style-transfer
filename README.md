@@ -14,8 +14,8 @@ and right edges of every frame match up when the image is wrapped around a room.
 
 | Source frame | Style reference | Output |
 |---|---|---|
-| `stairway_seq_000000.jpg` | `neuronWithBubbles_ref.jpeg` | `stairway_brained_out.jpg` |
-| abandoned brutalist stairwell, 3840×2160 | bio-organic membrane with oxygen bubbles, 5504×3072 | 3072×1728 |
+| [![Source frame — abandoned brutalist stairwell](stairway_seq_000000.jpg)](stairway_seq_000000.jpg) | [![Style reference — bio-organic membrane with oxygen bubbles](neuronWithBubbles_ref.jpeg)](neuronWithBubbles_ref.jpeg) | [![Output — the stairwell re-skinned as organic tissue](stairway_brained_out.jpg)](stairway_brained_out.jpg) |
+| abandoned brutalist stairwell — itself an AI render — 3840×2160 | bio-organic membrane with oxygen bubbles, shipped at 2048×1143 (from a 5504×3072 original) | 3072×1728 |
 
 The stairwell's arches, openings and depth layering survive the transfer — they just become
 tissue instead of concrete.
