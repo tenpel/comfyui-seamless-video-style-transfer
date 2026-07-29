@@ -6,6 +6,10 @@ ComfyUI workflow, ami egy fényképezett képsorozatot teljesen más anyagvilág
 4 falas projekcióhoz készült: a kimenet **X tengelyen varratmentesen tilingol**, vagyis minden
 kocka bal és jobb széle illeszkedik, amikor a kép körbeér a termen.
 
+> Ezzel a workflow-val készült a **Liquid Horizons** (2026) egyik jelenete —
+> egy négy falas immerzív projekciós munka. Úgy adom közre, ahogy volt,
+> a ténylegesen használt beállításokkal.
+
 *(English: [README.md](README.md))*
 
 | Forráskocka | Stílus-referencia | Kimenet |
@@ -318,7 +322,17 @@ Visszatérő negatívok: `grainy, noise, grit, dots, dither, low-res textures` (
 
 ---
 
-## 10. Megjegyzések
+## 10. Licenc
+
+- **Workflow és dokumentáció** — MIT. Használd, alakítsd, add ki kereskedelmileg is, attribúció nem kötelező (de jólesik).
+- **Példaképek** (`stairway_seq_000000.jpg`, `neuronWithBubbles_ref.jpeg`, `stairway_brained_out.jpg`) — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Megoszthatók és átdolgozhatók, forrásmegjelöléssel.
+- **A workflow által hivatkozott modellek, LoRA-k és custom node-ok** egyik licenc alá **sem** tartoznak — mindegyiknek saját feltételei vannak. Kereskedelmi felhasználás előtt nézd meg őket.
+
+A teljes szöveg: [LICENSE](LICENSE).
+
+---
+
+## 11. Megjegyzések
 
 ComfyUI 0.3.14 / frontend 0.6.0, RTX 4090 alatt készült és renderelt.
 Nagyjából 20 GB VRAM 64 kocka × 768×432 mellett.

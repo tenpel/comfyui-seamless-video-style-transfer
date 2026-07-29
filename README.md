@@ -6,6 +6,10 @@ material world, while keeping the original architecture, perspective and camera 
 Built for a 4-wall projection piece: the output tiles **seamlessly on the X axis**, so the left
 and right edges of every frame match up when the image is wrapped around a room.
 
+> This workflow produced one of the scenes in **Liquid Horizons** (2026),
+> a four-wall immersive projection piece. Released as-is, with the settings
+> that were actually used.
+
 *(Magyar leírás: [README.hu.md](README.hu.md))*
 
 | Source frame | Style reference | Output |
@@ -316,7 +320,17 @@ described as "organic network" glow like a screensaver unless you actively suppr
 
 ---
 
-## 10. Notes
+## 10. License
+
+- **Workflow and documentation** — MIT. Use it, change it, ship it commercially, no attribution required (though it is appreciated).
+- **Example images** (`stairway_seq_000000.jpg`, `neuronWithBubbles_ref.jpeg`, `stairway_brained_out.jpg`) — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Share and adapt with credit.
+- **Models, LoRAs and custom nodes** referenced by the workflow are **not** covered by either — each has its own terms. Check them before commercial use.
+
+See [LICENSE](LICENSE) for the full text.
+
+---
+
+## 11. Notes
 
 Built and rendered on ComfyUI 0.3.14 / frontend 0.6.0, RTX 4090.
 Roughly 20 GB VRAM at 64 frames × 768×432.
